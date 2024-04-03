@@ -1,0 +1,8 @@
+Dependencia Maven
+
+<dependency>
+	<groupId>es.gossan</groupId>
+	<artifactId>GosApi</artifactId>
+	<version>0.0.2</version>
+	<scope>provided</scope>
+</dependency>
